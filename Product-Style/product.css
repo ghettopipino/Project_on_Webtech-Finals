@@ -1,0 +1,91 @@
+/* === PRODUCTS SECTION === */
+.products-section {
+  text-align: center;
+  font-family: "Quicksand", sans-serif;
+  margin: 80px auto;
+  width: 90%;
+}
+
+/* === WRAPPER === */
+.product-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px; /* ✅ balanced spacing between cards */
+  max-width: 1100px;
+  margin: 0 auto 60px; /* ✅ space below each product group */
+  justify-items: center; /* ✅ centers cards horizontally in each grid cell */
+}
+
+.product-card {
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 250px; /* ✅ consistent size, but flexible inside grid */
+  box-sizing: border-box; /* ✅ prevents padding from breaking layout */
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.product-card h3 {
+  font-size: 20px;
+  margin: 15px 0 5px;
+  color: #333;
+}
+
+.product-card p {
+  color: #7b75c9;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* === BUTTON === */
+.buy-btn {
+  background-color: #7b75c9;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.buy-btn:hover {
+  background-color: #6a64b5;
+  transform: translateY(-2px);
+}
+
+/* === HOVER EFFECT ON CARD === */
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+@media (min-width: 768px) {
+  .product-grid {
+    gap: 20px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .product-grid {
+    gap: 20px;
+  }
+}

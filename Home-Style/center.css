@@ -1,0 +1,163 @@
+/* === LANDING PAGE === */
+.landing-page {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 150px 150px;
+  background: linear-gradient(135deg, #f8f9fb 0%, #e7f1ff 100%);
+  min-height: 90vh;
+  box-sizing: border-box;
+  flex-wrap: wrap; /* ensures responsiveness */
+}
+
+/* === LEFT SIDE TEXT === */
+.left-side {
+  max-width: 550px;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.left-side h1 {
+  font-size: clamp(2rem, 5vw, 3rem); /* scales nicely on different screens */
+  color: #1a1a1a;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.left-side p {
+  color: #444;
+  font-size: clamp(1rem, 2.5vw, 1.1rem);
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+/* === BUTTONS === */
+.buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.shop-now {
+  background-color: #7b75c9;
+  color: #fff;
+  box-shadow: 0 4px 10px #7b75c9;
+  height: 50px;
+  width: 150px;
+  text-align: center;
+  border-radius: 40px;
+  padding: 12px 28px;
+  transition: all 0.3s ease;
+  font-family: "Quicksand", sans-serif;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* hover and active effects */
+.shop-now:hover {
+  transform: scale(1.1);
+}
+
+.shop-now:active {
+  transform: scale(1.05);
+}
+
+.shop-now:hover span {
+  text-decoration: underline;
+}
+
+/* === RIGHT SIDE IMAGE === */
+.right-side img {
+  width: 500px;
+  max-width: 100%;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* === FLOATING ANIMATION === */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+
+/* === RESPONSIVE DESIGN === */
+
+/* Mobile devices */
+@media (max-width: 500px) {
+  .landing-page {
+    flex-direction: column-reverse;
+    padding: 60px 40px;
+    text-align: center;
+  }
+
+  .left-side {
+    max-width: 100%;
+  }
+
+  .left-side h1 {
+    font-size: 2.2rem;
+  }
+
+  .left-side p {
+    font-size: 1rem;
+  }
+
+  .right-side img {
+    width: 80%;
+    margin-bottom: 40px;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+}
+
+/* Tablets (501px to 1024px) */
+@media (min-width: 501px) and (max-width: 1024px) {
+  .landing-page {
+    flex-direction: row;
+    padding: 80px 60px;
+  }
+
+  .left-side h1 {
+    font-size: 2.5rem;
+  }
+
+  .left-side p {
+    font-size: 1.05rem;
+  }
+
+  .right-side img {
+    width: 60%;
+  }
+
+  .buttons {
+    justify-content: flex-start;
+  }
+}
+
+/* Small desktops (1025px to 1440px) */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .landing-page {
+    padding: 120px 100px;
+  }
+
+  .right-side img {
+    width: 450px;
+  }
+}
+
+/* Large desktops (1441px and above) */
+@media (min-width: 1441px) {
+  .landing-page {
+    padding: 150px 150px;
+  }
+
+  .right-side img {
+    width: 500px;
+  }
+}

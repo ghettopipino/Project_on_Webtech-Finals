@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Product Page | Shoppiste E-Commerce</title>
+    <link rel="stylesheet" href="Product-Style/center.css">
+    <link rel="stylesheet" href="Product-Style/general.css">
+    <link rel="stylesheet" href="Product-Style/header.css">
+    <link rel="stylesheet" href="Product-Style/product.css">
+    <link rel="stylesheet" href="About-Style/footer.css">
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+    <script src="cart.js" defer></script>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <div class="header">
+      <div class="left-section">
+            <img src="Images/logo.png">
+        <div class="Name"><strong>Shoppiste</strong> E-Commerce</div>
+      </div>
+      <div class="right-section">
+        <div class="nav-links">
+          <a href="Home.html">HOME</a>
+          <a href="Product.html" class="active">PRODUCT</a>
+          <a href="Cart.html">CART</a>
+          <a href="Checkout.html">CHECKOUT</a>
+          <a href="About.html">ABOUT</a>
+          <a href="Contact.html">CONTACT</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO IMAGE -->
+    <div class="container">
+      <img class="image" src="Images/product-image.png" alt="Product Image">
+    </div>
+
+    <!-- CATEGORY SECTION -->
+    <section class="category-section">
+      <h2>Product Categories</h2>
+      <div class="product-categories">
+        <div class="category-card" data-category="clothing"> Clothing & Fashion</div>
+        <div class="category-card" data-category="electronics"> Electronics & Gadgets</div>
+        <div class="category-card" data-category="home"> Home & Living</div>
+        <div class="category-card" data-category="beauty"> Beauty & Personal Care</div>
+        <div class="category-card" data-category="health"> Health & Wellness</div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="products-section">
+      <h2>Featured Products</h2>
+
+      <!-- CLOTHING -->
+      <h3 class="product-category-title" id="clothing"> Fashion & Clothing</h3>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="Product-Image/tshirt.png" alt="Product 1">
+          <h3>Bape T-Shirt</h3>
+          <p>₱5,000.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="1"
+            data-name="Bape T-Shirt"
+            data-price="5000"
+            data-image="Product-Image/tshirt.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/pants.png" alt="Product 7">
+          <h3>Chrome Hearts Pants</h3>
+          <p>₱50,000.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="7"
+            data-name="Chrome Hearts Pants"
+            data-price="50000"
+            data-image="Product-Image/pants.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/shoes (2).png" alt="Product 5">
+          <h3>Dunk Paris</h3>
+          <p>₱1,000,000.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="5"
+            data-name="Dunk Paris"
+            data-price="1000000"
+            data-image="Product-Image/shoes (2).png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/gusion.png" alt="Product 11">
+          <h3>Gusion T-Shirt</h3>
+          <p>₱1,000,000.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="11"
+            data-name="Gusion T-Shirt"
+            data-price="1000000"
+            data-image="Product-Image/gusion.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/jacket.png" alt="Product 13">
+          <h3>Carhartt Detriot Jacket</h3>
+          <p>₱4,999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="13"
+            data-name="Carhartt Detriot Jacket"
+            data-price="1000000"
+            data-image="Product-Image/Jacket.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/akp.png" alt="Product 19">
+          <h3>Alpha Kappa Rho T-Shirt</h3>
+          <p>₱300.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="19"
+            data-name="Alpha Kappa Rho T-Shirt"
+            data-price="300"
+            data-image="Product-Image/akp.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/act.png" alt="Product 20">
+          <h3>Asian College T-Shirt</h3>
+          <p>₱250.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="20"
+            data-name="Asian College T-Shirt"
+            data-price="250"
+            data-image="Product-Image/act.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/addidas.png" alt="Product 21">
+          <h3>Addidas Spezial Shoes</h3>
+          <p>₱4,999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="21"
+            data-name="Addidas Spezial Shoes"
+            data-price="250"
+            data-image="Product-Image/addidas.png">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- ELECTRONICS -->
+      <h3 class="product-category-title" id="electronics">Electronics & Gadgets</h3>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="Product-Image/headphones.png" alt="Product 2">
+          <h3>Wireless Headphones</h3>
+          <p>₱10,000.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="2"
+            data-name="Wireless Headphones"
+            data-price="10000"
+            data-image="Product-Image/headphones.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/speaker.png" alt="Product 6">
+          <h3>Bluetooth Speaker</h3>
+          <p>₱3,999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="6"
+            data-name="Bluetooth Speaker"
+            data-price="3999"
+            data-image="Product-Image/speaker.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/watch.png" alt="Product 3">
+          <h3>Smart Watch</h3>
+          <p>₱3,120.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="3"
+            data-name="Smart Watch"
+            data-price="3120"
+            data-image="Product-Image/watch.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/nokia.png" alt="Product 22">
+          <h3>Nokia 30310</h3>
+          <p>₱999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="22"
+            data-name="Nokia 30310"
+            data-price="999"
+            data-image="Product-Image/nokia.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/Asus ROG GX800VH.png" alt="Product 23">
+          <h3>Asus ROG GX800VH</h3>
+          <p>₱300,000.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="23"
+            data-name="Nokia 30310"
+            data-price="300000"
+            data-image="Product-Image/Asus ROG GX800VH.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/iphone.png" alt="Product 24">
+          <h3>Iphone 17</h3>
+          <p>₱100,000.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="23"
+            data-name="Iphone 17"
+            data-price="100000"
+            data-image="Product-Image/iphone.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/ps5.png" alt="Product 25">
+          <h3>Play Station 5</h3>
+          <p>₱50,000.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="25"
+            data-name="Play Station 5"
+            data-price="50000"
+            data-image="Product-Image/ps5.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/camera.png" alt="Product 26">
+          <h3>Cannon Camera</h3>
+          <p>₱20,000.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="26"
+            data-name="Cannon Camera"
+            data-price="20000"
+            data-image="Product-Image/camera.png">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- HOME -->
+      <h3 class="product-category-title" id="home">Home & Living</h3>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="Product-Image/lamp.png" alt="Product 4">
+          <h3>Modern Lamp</h3>
+          <p>₱1,500.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="4"
+            data-name="Modern Lamp"
+            data-price="1500"
+            data-image="Product-Image/lamp.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/cookware.png" alt="Product 8">
+          <h3>Cookware Set</h3>
+          <p>₱2,999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="8"
+            data-name="Cookware Set"
+            data-price="2999"
+            data-image="Product-Image/cookware.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/knife.png" alt="Product 16">
+          <h3>Knife Set</h3>
+          <p>₱1,999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="16"
+            data-name="Knife Set"
+            data-price="2999"
+            data-image="Product-Image/knife.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/sofa.png" alt="Product 27">
+          <h3>Sofa Set</h3>
+          <p>₱49,999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="27"
+            data-name="Knife Set"
+            data-price="49999"
+            data-image="Product-Image/sofa.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/table.png" alt="Product 28">
+          <h3>Table Set</h3>
+          <p>₱29,999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="28"
+            data-name="Table Set"
+            data-price="29999"
+            data-image="Product-Image/table.png">
+            Add to Cart
+          </button>
+        </div>
+
+         <div class="product-card">
+          <img src="Product-Image/bed.png" alt="Product 29">
+          <h3>Bed Set</h3>
+          <p>₱69,999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="29"
+            data-name="Bed Set"
+            data-price="69999"
+            data-image="Product-Image/bed.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/fridge.png" alt="Product 30">
+          <h3>Fridge</h3>
+          <p>₱89,999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="30"
+            data-name="Fridge"
+            data-price="89999"
+            data-image="Product-Image/fridge.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/cabinet.png" alt="Product 31">
+          <h3>Cabinet</h3>
+          <p>₱9,999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="31"
+            data-name="Cabinet"
+            data-price="89999"
+            data-image="Product-Image/cabinet.png">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+
+
+
+      <!-- BEAUTY -->
+      <h3 class="product-category-title" id="beauty">Beauty & Personal Care</h3>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="Product-Image/Foundation.png" alt="Product 12">
+          <h3>Foundation</h3>
+          <p>₱1,200.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="12"
+            data-name="Foundation"
+            data-price="1200"
+            data-image="Product-Image/Foundation.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/blush.png" alt="Product 14">
+          <h3>Blush</h3>
+          <p>₱999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="14"
+            data-name="Foundation"
+            data-price="999"
+            data-image="Product-Image/blush.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/Concealer.png" alt="Product 15">
+          <h3>Concealer</h3>
+          <p>₱999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="15"
+            data-name="Concealer"
+            data-price="999"
+            data-image="Product-Image/Concealer.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/toothbrush.png" alt="Product 32">
+          <h3>Tooth Brush Set</h3>
+          <p>₱599.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="32"
+            data-name="Tooth Brush Set"
+            data-price="599"
+            data-image="Product-Image/toothbrush.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/pedecure.png" alt="Product 33">
+          <h3>Pedicure Set</h3>
+          <p>₱399.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="33"
+            data-name="Pedicure Set"
+            data-price="599"
+            data-image="Product-Image/pedecure.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/lotion.png" alt="Product 34">
+          <h3>Aveeno Lotion</h3>
+          <p>₱999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="34"
+            data-name="Aveeno Lotion"
+            data-price="999"
+            data-image="Product-Image/lotion.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/soap.png" alt="Product 35">
+          <h3>Cetaphil Soap</h3>
+          <p>₱699.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="34"
+            data-name="Cetaphil Soap"
+            data-price="699"
+            data-image="Product-Image/soap.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/shampoo.png" alt="Product 36">
+          <h3>Tresemme Shampoo</h3>
+          <p>₱1,999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="34"
+            data-name="Tresemme Shampoo"
+            data-price="1999"
+            data-image="Product-Image/soap.png">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- HEALTH -->
+      <h3 class="product-category-title" id="health">Health & Wellness</h3>
+      <div class="product-grid">
+
+        <div class="product-card">
+          <img src="Product-Image/dumbell.png" alt="Product 16">
+          <h3>Dumbell Set</h3>
+          <p>₱4,999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="16"
+            data-name="Dumbell Set"
+            data-price="4,999"
+            data-image="Product-Image/dumbell.png">
+            Add to Cart
+          </button>
+        </div>
+
+         <div class="product-card">
+          <img src="Product-Image/Protien.png" alt="Product 17">
+          <h3>Protien Whey</h3>
+          <p>₱999.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="16"
+            data-name="Protien Whey"
+            data-price="999"
+            data-image="Product-Image/Protien.png">
+            Add to Cart
+          </button>
+        </div>
+
+         <div class="product-card">
+          <img src="Product-Image/Vitamins.png" alt="Product 18">
+          <h3>Multi Vitamin</h3>
+          <p>₱599.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="18"
+            data-name="Multi Vitamin"
+            data-price="599"
+            data-image="Product-Image/Vitamins.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/vitamins1.png" alt="Product 37">
+          <h3>Flat Belly Vitamin</h3>
+          <p>₱699.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="37"
+            data-name="Flat Belly Vitamin"
+            data-price="699"
+            data-image="Product-Image/vitamins1.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/threadmill.png" alt="Product 38">
+          <h3>Treadmill</h3>
+          <p>₱19,99.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="38"
+            data-name="Treadmill"
+            data-price="19999"
+            data-image="Product-Image/threadmill.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/creatine.png" alt="Product 39">
+          <h3>Creatine</h3>
+          <p>₱899.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="39"
+            data-name="Creatine"
+            data-price="899"
+            data-image="Product-Image/creatine.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/vitamind.png" alt="Product 40">
+          <h3>Vitamin D3</h3>
+          <p>₱799.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="40"
+            data-name="Vitamin D3"
+            data-price="799"
+            data-image="Product-Image/vitamind.png">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="product-card">
+          <img src="Product-Image/vitaminb12.png" alt="Product 41">
+          <h3>Vitamin B-12</h3>
+          <p>₱699.00</p>
+          <button class="buy-btn add-to-cart"
+            data-id="41"
+            data-name="Vitamin B-12"
+            data-price="699"
+            data-image="Product-Image/vitaminb12.png">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+          <div class="footer-left">
+            <h2>Shoppiste</h2>
+            <p>Your trusted online shopping destination for quality and convenience.</p>
+          </div>
+
+          <div class="footer-center">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="Home.html">Home</a></li>
+              <li><a href="Product.html">Products</a></li>
+              <li><a href="Cart.html">Cart</a></li>
+              <li><a href="About.html">About</a></li>
+              <li><a href="Contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-right">
+            <h3>Follow Us</h3>
+            <div class="social-links">
+              <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a href="https://twitter.com" target="_blank" aria-label="Twitter/X">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2025 Shoppiste E-Commerce | All Rights Reserved</p>
+        </div>
+      </footer>
+
+
+      <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      />
+
+
+    <!-- SCROLL FUNCTION -->
+    <script>
+      document.querySelectorAll('.category-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const targetId = card.getAttribute('data-category');
+          document.getElementById(targetId).scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+    </script>
+  </body>
+</html>

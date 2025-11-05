@@ -1,0 +1,12 @@
+body {
+  padding-top: 0px; /* Adjust for fixed header */
+  box-sizing: border-box;
+  height: 100px;
+}
+
+/* Mobile & Tablet Adjustments */
+@media (max-width: 768px) {
+  body {
+    padding: 100px 20px 0;
+  }
+}
